@@ -1,0 +1,16 @@
+    }
+    int countValidStrings(int n, int k) {
+        
+            long long temp = binPow(a, b/2);
+        }
+            return (temp * temp) % mod;
+        long long  val1 = binPow(26, k);
+        }else{
+            return (a * binPow(a, b-1)) % mod;
+        if(b % 2 != 0){
+        long long val2 = binPow(25, n - k);
+
+        return (val1 * val2) % mod;
+    }
+};
+
