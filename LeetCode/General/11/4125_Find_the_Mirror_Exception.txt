@@ -1,0 +1,16 @@
+class Solution {
+public:
+    int digit(int n){
+        int val  = 0;
+        while(n != 0){
+            int num = n % 10;
+            val = val * 10 + num;
+            n = n/10;
+        }
+
+        return val;
+    }
+
+    int findMirrorException(vector<int>& nums) {
+        int n= nums.size();
+        unordered_map<int, int> mp;
