@@ -1,0 +1,12 @@
+        if(nums[i] === 1){
+            count = i - j + 1;
+            
+        }else{
+            j = i +1;
+        }
+        maxCount = Math.max(count, maxCount);
+        i++;
+    }
+
+    return maxCount;
+};
