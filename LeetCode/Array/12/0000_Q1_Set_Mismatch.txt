@@ -1,0 +1,14 @@
+    for(let j=1; j<=n; j++){
+        if(!mp.has(j)){
+            miss = j;
+            break;
+        }
+    }
+
+    
+
+    const arr = [dup, miss];
+    return arr;
+};
+    }
+        }
