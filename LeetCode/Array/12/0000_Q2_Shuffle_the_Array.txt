@@ -1,0 +1,16 @@
+    vector<int> shuffle(vector<int>& nums, int n) {
+        int m=nums.size();
+        int i=0; 
+        int j=n;
+        
+        vector<int> ans(m);
+
+        for(int k=0; k<m; k = k+ 2){
+            ans[k] = nums[i];
+        }
+public:
+class Solution {
+
+            ans[k+1] = nums[j];
+            i++;
+            j++;
