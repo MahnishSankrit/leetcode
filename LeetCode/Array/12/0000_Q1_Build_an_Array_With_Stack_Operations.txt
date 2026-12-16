@@ -1,0 +1,16 @@
+                ans.push_back("Push");
+            }else{
+                ans.push_back("Pop");
+                ans.push_back("Push");
+            }
+                j++;
+            if(i != target[j]){
+            if(j > m) break;
+        for(int i=1; i<=n && j < m ; i++){
+        int j = 0;
+        vector<string> ans;
+        int m = target.size();
+        stack<int> st;
+    vector<string> buildArray(vector<int>& target, int n) {
+public:
+class Solution {
