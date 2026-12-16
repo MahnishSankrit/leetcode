@@ -1,0 +1,17 @@
+
+                int result = 0;
+                if(tokens[i] == "+"){
+                    result = b + a;
+                }else if(tokens[i] == "-"){
+                    result =  b - a;   
+                }else if(tokens[i] == "*"){
+                    result = a * b;
+                }else{
+                    result = b / a;
+                }
+                st.push(result);
+            }else{
+                st.push(stoi(tokens[i]));
+            }
+        }
+
