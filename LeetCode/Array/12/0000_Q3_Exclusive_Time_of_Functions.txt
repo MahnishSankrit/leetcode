@@ -1,0 +1,17 @@
+
+            int time = stoi(s.substr(pos2 + 1));
+
+            if(status == "start"){
+                if(!st.empty()){
+                    ans[st.top()] += time  - prev;
+
+                }
+
+                st.push(id);
+                prev = time;
+            }else{
+                ans[st.top()]   += time - prev + 1;
+                st.pop();
+                prev = time + 1;
+            }
+        }
