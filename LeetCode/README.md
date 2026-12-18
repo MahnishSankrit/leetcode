@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-![Total Solved](https://img.shields.io/badge/Solved-265-brightgreen) ![Easy](https://img.shields.io/badge/Easy-101-brightgreen) ![Medium](https://img.shields.io/badge/Medium-146-yellow) ![Hard](https://img.shields.io/badge/Hard-18-red) ![Streak](https://img.shields.io/badge/Streak-4_days-orange)
+![Total Solved](https://img.shields.io/badge/Solved-266-brightgreen) ![Easy](https://img.shields.io/badge/Easy-102-brightgreen) ![Medium](https://img.shields.io/badge/Medium-146-yellow) ![Hard](https://img.shields.io/badge/Hard-18-red) ![Streak](https://img.shields.io/badge/Streak-5_days-orange)
 
 Repository for LeetCode solutions synced automatically via **LeetCode Git Sync**.
 
@@ -8,15 +8,15 @@ Repository for LeetCode solutions synced automatically via **LeetCode Git Sync**
 
 | Metric | Count |
 | --- | --- |
-| Total Solved | 265 |
-| Easy | 101 |
+| Total Solved | 266 |
+| Easy | 102 |
 | Medium | 146 |
 | Hard | 18 |
-| Current Streak | 4 days |
+| Current Streak | 5 days |
 
 ## Languages Used
 
-- **Unknown**: 265
+- **Unknown**: 266
 
 ---
-*Last updated: 2026-12-17 · Synced to `MahnishSankrit/leetcode`*
+*Last updated: 2026-12-18 · Synced to `MahnishSankrit/leetcode`*
